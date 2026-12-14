@@ -18,6 +18,13 @@ const dashboardRouter =  require("./routes/dashboard");
 
 const app = express();
 
+app.get("/", (req, res) => {
+  res.status(200).json({
+    success: true,
+    message: "AI Resume Checker API is running"
+  });
+});
+
 app.set("trust proxy", 1);
 
 app.use(
